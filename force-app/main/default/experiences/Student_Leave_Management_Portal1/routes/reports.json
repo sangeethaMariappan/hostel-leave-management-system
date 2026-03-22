@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "793a8b2e-10cc-4127-b72c-0945c0f6c6aa",
+  "appPageId" : "87d48afc-9a3c-4f56-a0aa-f8d8d3046976",
+  "configurationTags" : [ ],
+  "devName" : "Reports__c",
+  "id" : "a29eee16-7530-4dc0-a784-d866ae75a067",
+  "label" : "Reports",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-reports",
+  "type" : "route",
+  "urlPrefix" : "reports"
+}

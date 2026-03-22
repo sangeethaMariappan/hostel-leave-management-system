@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "4fb20ae4-1ce5-4c24-8457-237824243651",
+  "appPageId" : "183138e4-d0a0-4c3c-b278-30fc2920140f",
+  "configurationTags" : [ ],
+  "devName" : "Enablement_Program_Video",
+  "id" : "6f165edc-98d1-4aee-9c02-a831843412b8",
+  "label" : "Enablement Program Video",
+  "routeType" : "enablement-program-video",
+  "type" : "route",
+  "urlPrefix" : "enablement-program-video"
+}

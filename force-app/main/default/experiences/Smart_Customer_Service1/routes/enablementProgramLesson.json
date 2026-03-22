@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "f6ec208b-29d8-48b5-a78f-f1d7e34c7755",
+  "appPageId" : "183138e4-d0a0-4c3c-b278-30fc2920140f",
+  "configurationTags" : [ ],
+  "devName" : "Enablement_Program_Text_Lesson",
+  "id" : "61bea9f0-57cf-46d1-a7f1-c5bc8dcd902d",
+  "label" : "Enablement Program Lesson",
+  "routeType" : "enablement-program-text-lesson",
+  "type" : "route",
+  "urlPrefix" : "enablement-program-text-lesson"
+}

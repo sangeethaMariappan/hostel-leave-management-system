@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "22c3c874-8ec9-4858-8f8d-03b99028d090",
+  "appPageId" : "183138e4-d0a0-4c3c-b278-30fc2920140f",
+  "configurationTags" : [ ],
+  "devName" : "Authorized_Page__c",
+  "id" : "7cd41d4b-fcd0-45fe-85f7-85b5786ec345",
+  "label" : "Authorized Page",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-authorized-page",
+  "type" : "route",
+  "urlPrefix" : "authorized-page"
+}

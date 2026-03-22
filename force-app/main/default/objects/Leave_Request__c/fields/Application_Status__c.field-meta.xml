@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_Status__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+OR(
+ISPICKVAL(Status__c , &quot;Pending Class Advisor Approval&quot;),
+ISPICKVAL(Status__c , &quot;Pending HOD Approval&quot;),
+ISPICKVAL(Status__c , &quot;Pending Warden Approval&quot;)
+),
+&quot;Pending&quot;,
+TEXT(Status__c)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Application Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

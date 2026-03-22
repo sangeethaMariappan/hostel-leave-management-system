@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "318ca5ae-1851-4e41-9ba6-4eab1ecc0434",
+  "appPageId" : "183138e4-d0a0-4c3c-b278-30fc2920140f",
+  "configurationTags" : [ ],
+  "devName" : "Apply_Leave__c",
+  "id" : "554a700a-77ee-4b91-832a-a35e9af24572",
+  "label" : "Apply Leave",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-apply-leave",
+  "type" : "route",
+  "urlPrefix" : "apply-leave"
+}

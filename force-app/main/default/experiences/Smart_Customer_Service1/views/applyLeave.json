@@ -1,0 +1,38 @@
+{
+  "appPageId" : "183138e4-d0a0-4c3c-b278-30fc2920140f",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "318ca5ae-1851-4e41-9ba6-4eab1ecc0434",
+  "label" : "Apply Leave",
+  "regions" : [ {
+    "id" : "695748a7-5f06-41b6-a3bd-bc7f5ca033bf",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "1ef78402-2c11-4c46-bc41-bae5e34450bf",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "090e57bd-8f21-4d28-a62f-613bb466896c",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Apply Leave"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "82a8bf15-9d0e-4e15-85cb-223279e225d7",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9ed0a117-6e55-4839-8f64-75f158444284",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-apply-leave"
+}

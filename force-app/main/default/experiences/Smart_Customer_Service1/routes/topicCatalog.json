@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "8d0baa0e-75c0-4871-992a-0457bd3f6529",
+  "appPageId" : "183138e4-d0a0-4c3c-b278-30fc2920140f",
+  "configurationTags" : [ ],
+  "devName" : "Topic_Catalog",
+  "id" : "f8fe8a4c-43af-4d6c-8542-76e58eb490d3",
+  "label" : "Topic Catalog",
+  "pageAccess" : "UseParent",
+  "routeType" : "topic-catalog",
+  "type" : "route",
+  "urlPrefix" : "topiccatalog"
+}

@@ -1,0 +1,15 @@
+{
+  "componentVariants" : [ {
+    "id" : "2f525a0a-83c9-49e5-8341-2fb73a72cc40",
+    "propertyOverrides" : {
+      "componentAttributes" : {
+        "NavigationMenuEditorRefresh" : "Portal_Menu"
+      }
+    },
+    "targetId" : "13ae7466-4649-4f1a-bd69-e8d78cefe4dd",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Default_Navigation_Menu_Component_Properties",
+  "id" : "08241fda-1a1e-4be3-88d4-d204fefe67c9",
+  "type" : "experienceVariation"
+}

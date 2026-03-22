@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "fc3f8e6f-a9b2-474d-9b22-e813b405f86a",
+  "appPageId" : "87d48afc-9a3c-4f56-a0aa-f8d8d3046976",
+  "configurationTags" : [ ],
+  "devName" : "Leave_Request_List__c",
+  "id" : "fda9a750-b398-4f9d-80b9-04f22af1ab2a",
+  "label" : "Leave Request List",
+  "objectApiName" : "Leave_Request__c",
+  "routeType" : "list-a04",
+  "type" : "route",
+  "urlPrefix" : "leave-request"
+}

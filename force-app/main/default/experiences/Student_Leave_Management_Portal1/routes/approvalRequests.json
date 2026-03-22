@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "efeca70a-0fcd-4db6-a67f-1c2e82f77d56",
+  "appPageId" : "87d48afc-9a3c-4f56-a0aa-f8d8d3046976",
+  "configurationTags" : [ ],
+  "devName" : "Approval_Requests__c",
+  "id" : "e5f312e1-6c66-495e-8bb3-f3783b04f749",
+  "label" : "Approval Requests",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-approval-requests",
+  "type" : "route",
+  "urlPrefix" : "approval-requests"
+}

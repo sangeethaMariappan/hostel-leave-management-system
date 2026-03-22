@@ -1,0 +1,38 @@
+{
+  "appPageId" : "87d48afc-9a3c-4f56-a0aa-f8d8d3046976",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a591a0dd-ea7b-4db8-9cab-650149706e19",
+  "label" : "Dashboards",
+  "regions" : [ {
+    "id" : "946ac660-fcd3-4c56-8b0b-a8cf293e3b5d",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "75aa276d-9dec-47eb-9df7-6a3f5c78601f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "646a83d1-d7ba-44dc-a8cd-b6507062fc50",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Dashboards"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "467726e8-2645-4511-88c6-b9dc1d211de7",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ecec79da-6391-4bb2-8cf8-3dfa03231d60",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-dashboards"
+}

@@ -1,0 +1,23 @@
+{
+  "appPageId" : "183138e4-d0a0-4c3c-b278-30fc2920140f",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "4c288011-9274-4c96-a1c3-3df72226eb7a",
+  "label" : "Enablement Program Related List",
+  "regions" : [ {
+    "id" : "62be4e6e-bda9-48ee-93ae-a9cfd633f6b7",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "7e3c850d-aab8-45d4-a37e-c576d9eed62b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "f631e480-a261-4161-a113-62a8b3fca946",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-0Qo"
+}
